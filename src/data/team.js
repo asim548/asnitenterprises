@@ -49,6 +49,7 @@ export const team = [
     name: 'Engr. Muhammad Ibrahim',
     position: 'Director',
     expertise: 'Finite Element Analysis & Finite Element Method Expert',
+    image: '/images/team/muhammad-ibrahim.png',
   },
   {
     name: 'Ms. Afirah Ghulam Ullah',
